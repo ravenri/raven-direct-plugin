@@ -30,7 +30,7 @@ characterize where a number will do. Understatement reads as more credible than 
 - House banned words and phrases: "significant" without a number; "strong" without a benchmark;
   "proven track record"; "recurring revenue" without naming the mechanism; "impaired" as a loose
   quality word; "corroborated" or "independently corroborated"; "translates to"; "appropriate" as a
-  credential judgment; "comfortable" as a vague comfort claim; "tension" or "the tension is"; "the
+  credit judgment; "comfortable" as a vague comfort claim; "tension" or "the tension is"; "the
   questions are whether"; "the most credit-relevant"; "the most material."
 - Filler and hedges: "key" as filler, "arguably," "quite," "very."
 - Em-dashes. Use commas, periods or semicolons instead.

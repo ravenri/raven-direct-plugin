@@ -73,11 +73,25 @@ Results come back in the conversation. Many skills also offer a Word document or
 - "Test the covenants on Project Z against the base case."
 - "Compare the credit agreements for Project Z and Project Y."
 
+## What the connector's tools can change
+
+Most of the Raven Direct connector's tools only read. The tools below change data in your Raven account. Claude uses them only when you ask.
+
+- **Delete.** Delete a report. Delete a financial model.
+- **Edit or replace.** Edit or rename a report or a financial model. Save your firm's underwriting thresholds to a report's checklist. Replace a deal's peer set, which also starts a new analysis run with those peers.
+- **Send files to Raven.** Upload documents to a deal. Upload downside-case models and workspace files. Add a workspace file to the deal's documents. Upload links and tickets expire after 15 to 30 minutes.
+- **Create.** Create a deal or a portfolio company, a report or a financial model. Start Raven's analysis of a deal's documents. Ask Raven to suggest a peer set.
+- **Download links.** Make short-lived links, valid for 5 to 15 minutes, to download your deal documents, reports, models, dashboards and workspace files. Anyone who has a link can open it until it expires.
+- **Sign in and sign out.** Connect this chat to your Raven account, or disconnect it.
+
+Creating a deal, starting analysis, uploading documents through Raven, adding a workspace file to the deal's documents, and creating, editing, renaming or deleting reports and models all wait for you to approve them in Raven before anything changes. Replacing a peer set and uploading downside cases or workspace files take effect straight away. Anything you create or upload is saved in your company's Raven account, where colleagues who can open the deal see it.
+
+The connector cannot send email or messages, post or publish anything outside your Raven account, make payments, or change who has access to your data.
+
 ## Data and privacy
 
 - **What the plugin contains.** Instructions for Claude (skills), document templates, a few helper scripts, and the address of the Raven Direct connector: `https://mcp.ravenrisk.ai/mcp`. The plugin itself stores no data.
 - **Where data goes.** The skills call only the Raven Direct connector, signed in as you, and see only the deals your Raven account can access. If you combine Raven with other tools you have connected in Claude, that is your choice, and those tools are governed by their own terms. Deal data stays in your company's Raven account under your agreement with Raven.
-- **What it changes.** Most skills only read. Through the Raven Direct connector, Claude can also create a deal, add a portfolio company to Raven Monitoring, upload documents, start Raven's analysis, set up a peer set, create, edit, rename or delete reports and financial models, and apply your firm's underwriting thresholds to a checklist. It does these only when you ask, and most of them wait for you to confirm in Raven before anything is saved.
 - **What the connector records.** Raven Direct logs each tool call for support and usage reporting: which tool, the signed-in user, their company, the deal name, timing and whether it succeeded. It does not log your questions, search terms, document content or results. Server logs also hold technical data such as IP addresses, kept for 30 days. See the [privacy policy](https://ravenrisk.ai/privacypolicy) for details, sub-processors and retention.
 - **Generated files.** Word and Excel files are built inside your Claude session with Claude's own file tools.
 
